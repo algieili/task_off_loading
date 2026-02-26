@@ -1,0 +1,170 @@
+:root {
+  --bg-color: #1a1a1a;
+  --panel-bg: #1a1a1a;
+  --panel-border: #444;
+  --header-bg: #2a2a2a;
+  --text-color: #ffffff;
+  --accent-blue: #0072bc;
+  --input-bg: #1a1a1a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a1a1a;
+  color: var(--text-color);
+  font-size: 13px;
+}
+
+.dashboard-container {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  height: 100vh;
+  padding: 10px;
+  gap: 10px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panel {
+  border: 1px solid var(--panel-border);
+  background: var(--panel-bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-header {
+  background: var(--header-bg);
+  padding: 5px 10px;
+  font-weight: bold;
+  font-size: 11px;
+  border-bottom: 1px solid var(--panel-border);
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.panel-content {
+  padding: 15px;
+  flex: 1;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  justify-content: space-between;
+}
+
+.form-group label {
+  color: #ddd;
+}
+
+.form-group input,
+.form-group select {
+  background: #1a1a1a;
+  border: 1px solid #555;
+  color: #fff;
+  padding: 2px 5px;
+  width: 150px;
+  border-radius: 2px;
+}
+
+.primary-button {
+  background: var(--accent-blue);
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.status-bar {
+  background: #e0e0e0;
+  color: #999;
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.data-row {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.final-decision {
+  color: #ff4d00;
+  font-weight: bold;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  flex: 1;
+}
+
+.chart-box {
+  border: 1px solid #444;
+  position: relative;
+  background: #000;
+}
+
+.log-section {
+  flex: 0 0 250px;
+}
+
+.log-header {
+  font-weight: bold;
+  padding: 5px;
+}
+
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #444;
+}
+
+.log-table th {
+  border: 1px solid #444;
+  text-align: left;
+  padding: 3px;
+  font-size: 11px;
+  background: #2a2a2a;
+}
+
+.log-table td {
+  border: 1px solid #444;
+  padding: 3px;
+  font-size: 11px;
+}
+
+.text-area {
+  width: 100%;
+  height: 60px;
+  background: #111;
+  border: 1px solid #444;
+  color: #888;
+  padding: 5px;
+  margin-top: 5px;
+  resize: none;
+}
